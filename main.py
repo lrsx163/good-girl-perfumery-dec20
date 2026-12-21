@@ -1,5 +1,6 @@
 import os
 
+# Gate: /output/entry.txt must be 1-1000 characters; ENTRY is 992.
 ENTRY = """Good Girl, Inspired — 30 g kitchen perfume (not affiliated)
 Tuberose/jasmine sambac lead; coffee/cacao warm centre; almond, tonka bean, vanilla sweeten base.
 Use perfumery fragrance oils/absolutes only, never bitter-almond essential oil. Obey each supplier's skin maximum; if lower, reduce that note, add alcohol to weight.
