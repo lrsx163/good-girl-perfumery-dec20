@@ -1,8 +1,8 @@
 # Good Girl, Inspired — A Kitchen Perfumery Recipe
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-7c3aed)](https://make.fun/c/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
-[![Python](https://img.shields.io/badge/python-3.13-3776ab)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![rank](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/lrsx163/good-girl-perfumery-dec20/rank.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![reward](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/lrsx163/good-girl-perfumery-dec20/reward.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
 
 A make.fun entry for "Good Girl, Inspired: A Kitchen Perfumery Recipe".
 `main.py` writes a 30 g inspired-by perfume recipe — built only from the
